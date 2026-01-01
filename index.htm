@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Khayrullayeva's page</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0f2027;
+  --bg2:#203a43;
+  --bg3:#2c5364;
+  --text:#ffffff;
+  --main:#00f2ff;
+}
+.light{
+  --bg:#f4f4f4;
+  --bg2:#ffffff;
+  --bg3:#eaeaea;
+  --text:#111;
+  --main:#0077ff;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+body{
+  background:linear-gradient(135deg,var(--bg),var(--bg2),var(--bg3));
+  color:var(--text);
+  transition:.4s;
+}
+
+nav{
+  position:fixed;
+  width:100%;
+  padding:15px 10%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,.4);
+  backdrop-filter:blur(10px);
+  z-index:1000;
+}
+
+nav h2{color:var(--main);}
+nav ul{display:flex;gap:20px;list-style:none;}
+nav a{color:var(--text);text-decoration:none;font-weight:500;}
+nav a:hover{color:var(--main);}
+
+.toggle{
+  cursor:pointer;
+  font-size:20px;
+}
+
+header{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:0 10%;
+}
+
+header h1{font-size:3.5rem;}
+header span{color:var(--main);}
+header p{margin:15px 0;font-size:1.3rem;}
+
+.btn{
+  display:inline-block;
+  padding:12px 30px;
+  background:var(--main);
+  color:black;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  transition:.3s;
+}
+.btn:hover{transform:scale(1.1);background:white;}
+
+section{padding:100px 10%;}
+h2{text-align:center;font-size:2.5rem;margin-bottom:50px;}
+
+.about{text-align:center;max-width:900px;margin:auto;font-size:1.1rem;}
+
+.skills, .projects{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+}
+
+.box{
+  background:rgba(255,255,255,.1);
+  padding:30px;
+  border-radius:20px;
+  text-align:center;
+  transition:.4s;
+}
+.box:hover{
+  transform:translateY(-10px);
+  background:rgba(255,255,255,.25);
+}
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:rgba(0,0,0,.4);
+}
+
+@media(max-width:768px){
+  header h1{font-size:2.4rem;}
+  nav ul{display:none;}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <h2>Khayrullayeva</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="toggle" onclick="toggleMode()">🌙</div>
+</nav>
+
+<header>
+  <div>
+    <h1>Hi, I'm <span>Khayrullayeva Munisa </span></h1>
+    <p id="typing"></p>
+    <a href="#projects" class="btn">welcome to my page</a>
+   <p>Subscribe to the official blog for more information.
+   </p>
+     <a href="https://t.me/khayrullayevam_oo7">Khayrullayeva's blog</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p class="about">
+   Hi! I am a junior level web developer and I create many websites of my own level. I am a student of Cyber ​​University and a graduate of Yamato IT Academy and a participant in the Digital Generation Project. I have Japanese N4 and English B2 certificates. Welcome to my official page. 
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="box">HTML5</div>
+    <div class="box">CSS3 / Grid / Flexbox</div>
+    <div class="box">JavaScript (ES6+)</div>
+    <div class="box">Animations</div>
+    <div class="box">Graphic design</div>
+    <div class="box">Responsive Design</div>
+    <div class="box">Startup ideas founder</div>
+
+</div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="box">
+      <h3>My Portfolio</h3>
+      <p>There are currently junior level portfolios and if you want to get more information about them, please contact me privately.</p>
+    </div>
+    <div class="box">
+      <h3>Landing Page</h3>
+      <p>Conversion-focused modern landing page.</p>
+    </div>
+    <div class="box">
+      <h3>Startup ideas founder</h3>
+      <p>PSM startup is expected to be implemented in 2026. If you have any questions about this startup, you can write to me privately.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p style="text-align:center">
+    Email: xayrullayevamunisa20@gmail.com <br>
+    Telegram: @khayrullayevas_oo7
+    instagram:@khayrullayeva_.oo7
+  </p>
+</section>
+
+<footer>
+  © 2026 Khayrullayeva | All rights reserved
+</footer>
+
+<script>
+/* Dark Light Mode */
+function toggleMode(){
+  document.body.classList.toggle("light");
+}
+
+/* Typing Animation */
+const text = "Professional Web Developer | UI Designer | Freelancer";
+let i = 0;
+function typing(){
+  if(i < text.length){
+    document.getElementById("typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(typing,80);
+  }
+}
+typing();
+
+/* Smooth Scroll */
+document.querySelectorAll('a[href^="#"]').forEach(a=>{
+  a.onclick=e=>{
+    e.preventDefault();
+    document.querySelector(a.getAttribute("href"))
+      .scrollIntoView({behavior:"smooth"});
+  }
+});
+</script>
+
+</body>
+</html>
